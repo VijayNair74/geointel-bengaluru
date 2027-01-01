@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-18T23:25:45.216794+00:00",
+  "generated_at_utc": "2027-01-01T11:08:44.120063+00:00",
   "layers": [
     {
       "layer": "airports",
@@ -13,7 +13,7 @@
     },
     {
       "layer": "buildings",
-      "feature_count": 29405,
+      "feature_count": 29983,
       "crs": "EPSG:4326",
       "null_geometry_count": 0,
       "invalid_geometry_count": 0,
@@ -25,7 +25,7 @@
     },
     {
       "layer": "developer_projects",
-      "feature_count": 788,
+      "feature_count": 789,
       "crs": "EPSG:4326",
       "null_geometry_count": 0,
       "invalid_geometry_count": 0,
@@ -37,7 +37,7 @@
     },
     {
       "layer": "drains",
-      "feature_count": 3114,
+      "feature_count": 3141,
       "crs": "EPSG:4326",
       "null_geometry_count": 0,
       "invalid_geometry_count": 0,
@@ -58,7 +58,7 @@
     },
     {
       "layer": "healthcare",
-      "feature_count": 2378,
+      "feature_count": 2390,
       "crs": "EPSG:4326",
       "null_geometry_count": 0,
       "invalid_geometry_count": 0,
@@ -69,7 +69,7 @@
     },
     {
       "layer": "highways",
-      "feature_count": 2239,
+      "feature_count": 2247,
       "crs": "EPSG:4326",
       "null_geometry_count": 0,
       "invalid_geometry_count": 0,
@@ -101,7 +101,7 @@
     },
     {
       "layer": "parks",
-      "feature_count": 3817,
+      "feature_count": 3861,
       "crs": "EPSG:4326",
       "null_geometry_count": 0,
       "invalid_geometry_count": 0,
@@ -125,7 +125,7 @@
     },
     {
       "layer": "retail",
-      "feature_count": 1365,
+      "feature_count": 1374,
       "crs": "EPSG:4326",
       "null_geometry_count": 0,
       "invalid_geometry_count": 0,
@@ -136,7 +136,7 @@
     },
     {
       "layer": "roads",
-      "feature_count": 8783,
+      "feature_count": 8807,
       "crs": "EPSG:4326",
       "null_geometry_count": 0,
       "invalid_geometry_count": 0,
@@ -146,7 +146,7 @@
     },
     {
       "layer": "schools",
-      "feature_count": 2796,
+      "feature_count": 2809,
       "crs": "EPSG:4326",
       "null_geometry_count": 0,
       "invalid_geometry_count": 0,
@@ -159,7 +159,7 @@
     },
     {
       "layer": "water",
-      "feature_count": 9202,
+      "feature_count": 9203,
       "crs": "EPSG:4326",
       "null_geometry_count": 0,
       "invalid_geometry_count": 0,
